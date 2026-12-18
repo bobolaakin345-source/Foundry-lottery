@@ -1,51 +1,84 @@
-## Foundry
+# 🎰 Foundry Lottery
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+A decentralised lottery smart contract built with **Solidity** and **Foundry**, using **Chainlink VRF** for verifiable random winner selection and **Chainlink Automation** to help trigger the lottery process.
 
-Foundry consists of:
+## 📌 Project Overview
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+This project explores how to build a decentralised lottery system on Ethereum.
 
-## Documentation
+Participants can enter the lottery, and a winner is selected using verifiable randomness rather than relying on a developer to choose the winner.
 
-https://book.getfoundry.sh/
+## ⚙️ Technologies Used
 
-## Usage
+- Solidity
+- Foundry
+- Chainlink VRF
+- Chainlink Automation
+- Ethereum
 
-### Build
+## 🔑 Core Features
 
-```shell
-$ forge build
+- Lottery participation through a smart contract.
+- Verifiable random winner selection using Chainlink VRF.
+- Automated lottery upkeep using Chainlink Automation.
+- Winner selection and prize distribution.
+
+## 📂 Main Smart Contract Functions
+
+The lottery contract includes functions such as:
+
+- `enterRaffle()` – Allows participants to enter the lottery.
+- `checkUpkeep()` – Checks whether the lottery is ready for execution.
+- `performUpkeep()` – Performs the lottery upkeep process.
+- `fulfillRandomWords()` – Handles the random number returned by Chainlink VRF.
+
+## 🧪 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/bobolaakin345-source/Foundry-lottery.git
 ```
 
-### Test
+Enter the project directory:
 
-```shell
-$ forge test
+```bash
+cd Foundry-lottery
 ```
 
-### Format
+Build the project:
 
-```shell
-$ forge fmt
+```bash
+forge build
 ```
 
-### Gas Snapshots
+Run the tests:
 
-```shell
-$ forge snapshot
+```bash
+forge test -vvv
 ```
 
-### Anvil
+## 📚 What I'm Learning
 
-```shell
-$ anvil
-```
+Through this project, I'm improving my understanding of:
 
-### Deploy
+- Smart contract development with Solidity.
+- Testing and debugging with Foundry.
+- Verifiable randomness.
+- Chainlink VRF and Automation.
+- Decentralised application development.
+
+## 👨‍💻 Author
+
+**AkinOnChain**
+
+Smart Contract Developer in Training | Solidity | Foundry | Web3
+
+GitHub: [@bobolaakin345-source](https://github.com/bobolaakin345-source)
+
+---
+
+*Learning, building and growing in Web3, one smart contract at a time.* 🚀
 
 ```shell
 $ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
